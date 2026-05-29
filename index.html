@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nueva York 2026 · Guía de viaje</title>
+  <meta name="description" content="Guía de viaje para Nueva York con vuelos, traslado, itinerarios, restaurantes, miradores, excursiones y enlaces útiles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#070A12; --card:rgba(255,255,255,.085); --line:rgba(255,255,255,.16); --text:#FFF8EF; --muted:#B9BFCD; --gold:#F6C96B; --pink:#FF5A91; --blue:#6CD9FF; --green:#94FFC8; --shadow:0 28px 90px rgba(0,0,0,.45); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Manrope,system-ui,-apple-system,Segoe UI,sans-serif; color:var(--text); background:radial-gradient(circle at 7% 0%,rgba(255,90,145,.25),transparent 34rem),radial-gradient(circle at 85% 8%,rgba(108,217,255,.18),transparent 34rem),radial-gradient(circle at 50% 95%,rgba(246,201,107,.13),transparent 34rem),linear-gradient(180deg,#050711 0%,#0C1222 48%,#070A12 100%); overflow-x:hidden; }
+    body:before { content:""; position:fixed; inset:0; pointer-events:none; z-index:-1; background-image:linear-gradient(rgba(255,255,255,.032) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.032) 1px,transparent 1px); background-size:44px 44px; mask-image:linear-gradient(to bottom,black,transparent 78%); }
+    a { color:inherit; text-decoration:none; } img { display:block; max-width:100%; }
+    .wrap { width:min(1200px,calc(100% - 30px)); margin:0 auto; }
+    .nav { position:sticky; top:0; z-index:50; background:rgba(7,10,18,.76); backdrop-filter:blur(18px); border-bottom:1px solid rgba(255,255,255,.10); }
+    .nav-inner { min-height:72px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:-.04em; }
+    .brand-mark { width:42px; height:42px; border-radius:16px; display:grid; place-items:center; color:#170D10; background:linear-gradient(135deg,var(--pink),var(--gold)); box-shadow:0 16px 44px rgba(255,90,145,.24); }
+    .nav-links { display:flex; gap:8px; overflow-x:auto; padding:10px 0; }
+    .nav-links a { white-space:nowrap; color:var(--muted); font-size:13px; font-weight:800; padding:10px 12px; border-radius:999px; }
+    .nav-links a:hover { background:rgba(255,255,255,.10); color:#fff; }
+    .pill { display:inline-flex; align-items:center; gap:8px; padding:9px 13px; border-radius:999px; border:1px solid var(--line); background:rgba(255,255,255,.09); backdrop-filter:blur(18px); font-size:13px; font-weight:800; }
+    .hero { padding:34px 0 38px; }
+    .hero-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:22px; }
+    .hero-main { min-height:650px; border-radius:42px; padding:32px; overflow:hidden; position:relative; box-shadow:var(--shadow); border:1px solid var(--line); background:linear-gradient(180deg,rgba(5,7,17,.08),rgba(5,7,17,.90)),url('https://images.unsplash.com/photo-1522083165195-3424ed129620?auto=format&fit=crop&w=1700&q=88') center/cover; display:flex; flex-direction:column; justify-content:space-between; }
+    h1 { max-width:780px; margin:22px 0 18px; font-size:clamp(54px,8vw,116px); line-height:.88; letter-spacing:-.08em; font-weight:800; }
+    .lead { max-width:720px; font-size:clamp(17px,2vw,21px); line-height:1.55; color:#F0ECE6; font-weight:500; }
+    .quick { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:26px; }
+    .q { padding:15px; border:1px solid rgba(255,255,255,.14); background:rgba(6,8,18,.54); backdrop-filter:blur(16px); border-radius:22px; }
+    .q b { display:block; font-size:19px; letter-spacing:-.04em; }
+    .q span { display:block; color:var(--muted); font-size:12px; margin-top:5px; line-height:1.38; }
+    .side { display:grid; gap:22px; }
+    .side-card { min-height:314px; position:relative; overflow:hidden; border-radius:36px; border:1px solid var(--line); background:var(--card); box-shadow:var(--shadow); }
+    .side-card img { width:100%; height:100%; object-fit:cover; filter:saturate(1.08) contrast(1.05); }
+    .caption { position:absolute; left:18px; right:18px; bottom:18px; padding:16px; border-radius:22px; background:rgba(6,8,18,.64); border:1px solid rgba(255,255,255,.14); backdrop-filter:blur(18px); }
+    .caption b { display:block; font-size:18px; }
+    .caption small { display:block; margin-top:5px; color:var(--muted); line-height:1.45; }
+    section { padding:42px 0; }
+    .section-head { display:flex; align-items:end; justify-content:space-between; gap:18px; margin-bottom:20px; }
+    h2 { margin:0; font-size:clamp(36px,5vw,66px); line-height:.95; letter-spacing:-.06em; font-weight:800; }
+    .section-head p { max-width:640px; margin:0; color:var(--muted); line-height:1.55; }
+    .grid-4 { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .travel-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .weather,.ticket,.food-card,.info-card,.travel-card { border:1px solid var(--line); border-radius:28px; background:linear-gradient(180deg,rgba(255,255,255,.115),rgba(255,255,255,.045)); padding:18px; box-shadow:0 18px 60px rgba(0,0,0,.18); }
+    .weather .emoji { font-size:31px; }
+    .weather h3,.ticket h3,.food-card h3,.info-card h3,.travel-card h3 { margin:10px 0 8px; font-size:20px; letter-spacing:-.035em; }
+    .weather p,.ticket p,.food-card p,.info-card p,.travel-card p,.travel-card li { margin:0; color:var(--muted); line-height:1.48; font-size:14px; }
+    .travel-card ul { padding-left:18px; margin:12px 0 0; }
+    .travel-card li { margin-bottom:7px; }
+    .travel-card b { color:#fff; }
+    .plans { display:grid; gap:18px; }
+    details.plan { border:1px solid var(--line); border-radius:34px; overflow:hidden; background:linear-gradient(180deg,rgba(255,255,255,.105),rgba(255,255,255,.045)); box-shadow:0 20px 70px rgba(0,0,0,.25); }
+    details.plan[open] { background:linear-gradient(180deg,rgba(255,255,255,.145),rgba(255,255,255,.055)); }
+    summary { list-style:none; cursor:pointer; display:grid; grid-template-columns:260px 1fr auto; align-items:center; gap:22px; padding:18px; }
+    summary::-webkit-details-marker { display:none; }
+    .plan-img { height:200px; border-radius:24px; overflow:hidden; position:relative; }
+    .plan-img img { width:100%; height:100%; object-fit:cover; }
+    .tag { position:absolute; top:12px; left:12px; padding:8px 10px; border-radius:999px; background:rgba(6,8,18,.72); border:1px solid rgba(255,255,255,.15); backdrop-filter:blur(14px); font-size:11px; font-weight:800; letter-spacing:.02em; }
+    .plan-title h3 { margin:0; font-size:clamp(25px,3.5vw,40px); line-height:.98; letter-spacing:-.055em; font-weight:800; }
+    .plan-title p { margin:10px 0 0; color:var(--muted); line-height:1.5; }
+    .chev { width:50px; height:50px; border-radius:18px; display:grid; place-items:center; background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.14); font-size:24px; transition:.25s; }
+    details[open] .chev { transform:rotate(180deg); background:rgba(246,201,107,.18); }
+    .body { padding:0 18px 22px; }
+    .inside { border-top:1px solid rgba(255,255,255,.10); padding-top:18px; display:grid; grid-template-columns:1.18fr .82fr; gap:16px; }
+    .panel { padding:18px; border-radius:26px; border:1px solid rgba(255,255,255,.12); background:rgba(6,8,18,.38); }
+    .timeline { display:grid; gap:12px; }
+    .step { display:grid; grid-template-columns:88px 1fr; gap:13px; padding:14px; border-radius:19px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.08); }
+    .time { font-weight:800; color:var(--gold); font-size:13px; line-height:1.3; }
+    .step b { display:block; margin-bottom:5px; }
+    .step span { display:block; color:var(--muted); font-size:14px; line-height:1.47; }
+    .route { margin-top:7px; padding:9px 10px; border-radius:14px; background:rgba(108,217,255,.09); border:1px solid rgba(108,217,255,.18); color:#DDF7FF!important; }
+    .mini-grid { display:grid; gap:10px; }
+    .mini { padding:13px; border-radius:18px; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.08); }
+    .mini b { display:block; margin-bottom:5px; }
+    .mini p { margin:0; color:var(--muted); font-size:14px; line-height:1.45; }
+    .links { display:flex; flex-wrap:wrap; gap:9px; margin-top:14px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:11px 13px; border-radius:999px; border:1px solid rgba(255,255,255,.16); background:rgba(255,255,255,.09); font-size:13px; font-weight:800; transition:.2s; }
+    .btn:hover { transform:translateY(-2px); background:rgba(255,255,255,.15); }
+    .btn.gold { background:linear-gradient(135deg,var(--gold),#FF9556); color:#160F0A; border:0; }
+    .ticket-grid,.food-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+    .food-head { display:flex; justify-content:space-between; gap:10px; align-items:center; margin-bottom:10px; }
+    .food-head span { padding:7px 10px; border-radius:999px; background:rgba(148,255,200,.12); border:1px solid rgba(148,255,200,.25); font-weight:800; color:#CAFFDF; font-size:12px; }
+    .food-head small { color:var(--muted); font-weight:700; text-align:right; }
+    .addr,.food-type { color:#fff!important; font-weight:650; margin-bottom:9px!important; }
+    .highlight { border:1px solid var(--line); border-radius:34px; padding:24px; background:linear-gradient(135deg,rgba(255,90,145,.17),rgba(108,217,255,.10)),rgba(255,255,255,.05); display:grid; grid-template-columns:1fr auto; gap:18px; align-items:center; }
+    .highlight p { color:var(--muted); line-height:1.55; margin:10px 0 0; }
+    .floating { position:fixed; right:18px; bottom:18px; z-index:90; width:55px; height:55px; border-radius:20px; display:grid; place-items:center; background:linear-gradient(135deg,var(--pink),var(--gold)); color:#150B10; font-size:24px; font-weight:800; box-shadow:0 18px 50px rgba(0,0,0,.35); }
+    footer { padding:54px 0 84px; text-align:center; color:var(--muted); }
+    @media(max-width:950px) { .hero-grid,.inside{grid-template-columns:1fr} .quick,.grid-4{grid-template-columns:repeat(2,1fr)} .travel-grid,.ticket-grid,.food-grid{grid-template-columns:1fr 1fr} summary{grid-template-columns:1fr} .plan-img{height:230px} .chev{justify-self:end;margin-top:-62px} .section-head{display:block} .section-head p{margin-top:12px} .highlight{grid-template-columns:1fr} }
+    @media(max-width:640px) { .wrap{width:min(100% - 22px,1200px)} .nav-inner{display:block;padding:10px 0} .brand{justify-content:center} h1{font-size:58px} .hero-main{min-height:650px;border-radius:32px;padding:23px} .quick,.grid-4,.travel-grid,.ticket-grid,.food-grid{grid-template-columns:1fr} .step{grid-template-columns:70px 1fr} .time{font-size:12px} .side-card{min-height:245px} }
+  </style>
+</head>
+
+<body id="top">
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><span class="brand-mark">NY</span><span>Nueva York 2026</span></a>
+      <div class="nav-links">
+        <a href="#viaje">Vuelos</a>
+        <a href="#estrategia">Estrategia</a>
+        <a href="#itinerarios">Itinerarios</a>
+        <a href="#excursiones">Excursiones</a>
+        <a href="#tickets">Tickets</a>
+        <a href="#restaurantes">Restaurantes</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-main">
+        <div>
+          <span class="pill">✨ Del 3 al 9 de junio · Base en Times Square South</span>
+          <h1>Nueva York 2026</h1>
+          <p class="lead">Una semana para descubrir los lugares más icónicos, fotogénicos y memorables de Nueva York. Cada itinerario está organizado para optimizar desplazamientos, aprovechar el clima y combinar miradores, barrios, monumentos, museos y experiencias especiales.</p>
+        </div>
+        <div class="quick">
+          <div class="q"><b>Ida</b><span>03/06 · LH9160 · BIO 12:30 → EWR 14:55</span></div>
+          <div class="q"><b>Vuelta</b><span>09/06 · LH9159 · EWR 21:15 → BIO 10:45 (+1)</span></div>
+          <div class="q"><b>Hotel</b><span>SpringHill Suites Manhattan/Times Square South</span></div>
+          <div class="q"><b>Equipaje</b><span>Maleta facturada + cabina + artículo personal</span></div>
+        </div>
+      </div>
+      <div class="side">
+        <article class="side-card"><img src="https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=1200&q=88" alt="Skyline de Nueva York"><div class="caption"><b>Regla de oro</b><small>Si sale un día despejado, conviene priorizar miradores, Brooklyn Bridge, DUMBO o el ferry gratuito para ver la Estatua.</small></div></article>
+        <article class="side-card"><img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=1200&q=88" alt="Calles de Manhattan"><div class="caption"><b>Planificación flexible</b><small>Los itinerarios agrupan lugares cercanos para reducir desplazamientos y aprovechar mejor cada jornada.</small></div></article>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="viaje">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Información del viaje.</h2>
+          <p>Datos principales de vuelos, hotel, equipaje, llegada a Newark y regreso a Bilbao.</p>
+        </div>
+
+        <div class="travel-grid">
+          <article class="travel-card">
+            <span class="pill">✈️ Ida</span>
+            <h3>Bilbao → Newark</h3>
+            <ul>
+              <li><b>Fecha:</b> miércoles 3 de junio de 2026</li>
+              <li><b>Vuelo:</b> LH9160</li>
+              <li><b>Operado por:</b> United Airlines, en nombre de Lufthansa</li>
+              <li><b>Salida:</b> Bilbao BIO · 12:30</li>
+              <li><b>Llegada:</b> Newark EWR · 14:55</li>
+              <li><b>Terminal llegada:</b> Terminal C</li>
+              <li><b>Duración:</b> 8h 25m</li>
+              <li><b>Avión:</b> Boeing 757-200</li>
+            </ul>
+          </article>
+
+          <article class="travel-card">
+            <span class="pill">✈️ Vuelta</span>
+            <h3>Newark → Bilbao</h3>
+            <ul>
+              <li><b>Fecha:</b> martes 9 de junio de 2026</li>
+              <li><b>Vuelo:</b> LH9159</li>
+              <li><b>Operado por:</b> United Airlines, en nombre de Lufthansa</li>
+              <li><b>Salida:</b> Newark EWR · 21:15</li>
+              <li><b>Llegada:</b> Bilbao BIO · 10:45 del 10 de junio</li>
+              <li><b>Terminal salida:</b> Terminal C</li>
+              <li><b>Duración:</b> 7h 30m</li>
+              <li><b>Avión:</b> Boeing 757-200</li>
+            </ul>
+          </article>
+
+          <article class="travel-card">
+            <span class="pill">🧳 Equipaje</span>
+            <h3>Maleta facturada + cabina</h3>
+            <ul>
+              <li><b>Plan:</b> vais a facturar maleta.</li>
+              <li><b>Cabina:</b> 1 equipaje de mano de hasta 8 kg por persona.</li>
+              <li><b>Artículo personal:</b> mochila, bolso, cámara o portátil.</li>
+              <li><b>Tarifa base:</b> Economy Light.</li>
+              <li><b>Importante:</b> la maleta facturada debe estar añadida/comprada antes del viaje o en aeropuerto.</li>
+              <li><b>Referencia de tarifa:</b> primera maleta facturada hasta 50 lb / 23 kg: 70 EUR si se paga como primer equipaje en Economy Light.</li>
+            </ul>
+          </article>
+
+          <article class="travel-card">
+            <span class="pill">🏨 Hotel</span>
+            <h3>SpringHill Suites Manhattan/Times Square South</h3>
+            <p>Base muy cómoda para moverse por Midtown, Penn Station, Times Square, Broadway y Hudson Yards.</p>
+            <div class="links"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=SpringHill%20Suites%20by%20Marriott%20New%20York%20Manhattan%20Times%20Square%20South" target="_blank">Google Maps</a></div>
+          </article>
+
+          <article class="travel-card">
+            <span class="pill">🚕 Newark → Hotel</span>
+            <h3>Opción cómoda</h3>
+            <p>Taxi, Uber o Lyft. Recomendable si llegáis cansados o con maleta facturada.</p>
+            <ul>
+              <li><b>Tiempo:</b> 45-90 min según tráfico.</li>
+              <li><b>Precio orientativo:</b> 90-130 $ con peajes y propina.</li>
+              <li><b>Ventaja:</b> puerta a puerta.</li>
+            </ul>
+            <div class="links"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Newark%20Liberty%20International%20Airport%20to%20SpringHill%20Suites%20by%20Marriott%20New%20York%20Manhattan%20Times%20Square%20South" target="_blank">Ruta Maps</a></div>
+          </article>
+
+          <article class="travel-card">
+            <span class="pill">🚆 Newark → Hotel</span>
+            <h3>Opción económica</h3>
+            <p>AirTrain + NJ Transit hasta New York Penn Station y paseo hasta el hotel.</p>
+            <ul>
+              <li><b>Paso 1:</b> AirTrain hasta Newark Airport Railroad Station.</li>
+              <li><b>Paso 2:</b> NJ Transit hasta New York Penn Station.</li>
+              <li><b>Paso 3:</b> caminar 8-12 min al hotel.</li>
+              <li><b>Precio orientativo:</b> 16-20 $ por persona.</li>
+            </ul>
+            <div class="links"><a class="btn gold" href="https://www.njtransit.com/airport" target="_blank">NJ Transit</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="estrategia">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Estrategia recomendada para la semana.</h2>
+          <p>La mejor forma de disfrutar Nueva York es adaptar cada jornada al clima. Los días despejados son para skyline y miradores; los días nublados funcionan muy bien para barrios; y la lluvia se aprovecha mejor con museos, mercados cubiertos y Broadway.</p>
+        </div>
+        <div class="grid-4">
+          <div class="weather"><div class="emoji">☀️</div><h3>Día despejado</h3><p>Top of the Rock, SUMMIT, Edge, Brooklyn Bridge, DUMBO, Staten Island Ferry o skyline desde Brooklyn.</p></div>
+          <div class="weather"><div class="emoji">🌤️</div><h3>Día suave</h3><p>Central Park, Columbia University, SoHo, Nolita, West Village, High Line y paseos largos.</p></div>
+          <div class="weather"><div class="emoji">🌧️</div><h3>Día lluvioso</h3><p>MoMA, MET, Historia Natural, Grand Central, Chelsea Market, cafés y Broadway.</p></div>
+          <div class="weather"><div class="emoji">🚌</div><h3>Día de excursión</h3><p>Washington o Contrastes de Nueva York. Jornada intensa y bloque principal del día.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="itinerarios">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Itinerarios flexibles.</h2>
+          <p>Siete planes completos más el día de llegada. Todos parten desde el hotel o desde el aeropuerto y están ordenados por cercanía, transporte y lógica de recorrido.</p>
+        </div>
+        <div class="plans">
+          <details class="plan" open>
+            <summary>
+              <div class="plan-img">
+                <img src="https://images.unsplash.com/photo-1500916434205-0c77489c6cf7?auto=format&fit=crop&w=1300&q=88" alt="Llegada a Newark + traslado al hotel + primera tarde suave">
+                <span class="tag">DÍA DE LLEGADA</span>
+              </div>
+              <div class="plan-title">
+                <h3>Llegada a Newark + traslado al hotel + primera tarde suave</h3>
+                <p>El primer día está pensado para aterrizar, pasar inmigración, recoger maletas, llegar al hotel sin estrés y hacer un paseo sencillo por Times Square / Bryant Park.</p>
+              </div>
+              <div class="chev">⌄</div>
+            </summary>
+            <div class="body">
+              <div class="inside">
+                <div class="panel timeline">
+                  
+              <div class="step">
+                <div class="time">14:55</div>
+                <div>
+                  <b>Aterrizaje en Newark</b>
+                  <span>Llegada prevista del vuelo LH9160 a Newark Terminal C. Después toca inmigración, recogida de maleta facturada y salida hacia transporte.</span>
+                  <span class="route">🛬 Calculad 60-90 min entre aterrizaje, controles y maletas</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">16:15</div>
+                <div>
+                  <b>Opción cómoda: taxi / Uber / Lyft</b>
+                  <span>La opción más fácil si vais cansados o con maleta facturada. Os deja directamente en el hotel.</span>
+                  <span class="route">🚕 45-90 min según tráfico · aprox. 90-130 $ con peajes/propina</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">16:15</div>
+                <div>
+                  <b>Opción económica: AirTrain + NJ Transit</b>
+                  <span>Seguir señales de AirTrain, bajar en Newark Airport Railroad Station y coger NJ Transit hasta New York Penn Station. Desde allí, caminar al hotel.</span>
+                  <span class="route">🚆 35-50 min hasta Penn Station + 8-12 min andando · aprox. 16-20 $ por persona</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">17:30</div>
+                <div>
+                  <b>Llegada estimada al hotel</b>
+                  <span>Check-in, dejar maletas, ducha rápida si apetece y descanso corto. No conviene meter un plan exigente el primer día.</span>
+                  <span class="route">🏨 SpringHill Suites Manhattan/Times Square South</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">19:00</div>
+                <div>
+                  <b>Primer paseo: Times Square</b>
+                  <span>Paseo sencillo desde el hotel. Es turístico, sí, pero como primer impacto de Nueva York funciona muy bien, especialmente al anochecer.</span>
+                  <span class="route">🚶 Hotel → Times Square: 10-15 min aprox.</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">20:00</div>
+                <div>
+                  <b>Cena fácil cerca del hotel</b>
+                  <span>Los Tacos No. 1, Joe’s Pizza o Shake Shack son opciones prácticas para cenar sin reserva ni complicaciones.</span>
+                  <span class="route">🍕 Cena rápida + vuelta tranquila</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">21:30</div>
+                <div>
+                  <b>Descanso</b>
+                  <span>La prioridad es dormir bien para aprovechar el primer día completo.</span>
+                  <span class="route">😴 No alargar demasiado por jet lag</span>
+                </div>
+              </div>
+                </div>
+                <div class="panel">
+                  <div class="mini-grid">
+                    <div class="mini"><b>Por qué merece la pena</b><p>Evita empezar el viaje agotados. Con vuelo, inmigración, maleta y traslado, lo inteligente es paseo corto, cena fácil y dormir.</p></div>
+                    <div class="mini"><b>Mejores fotos</b><p>Primeras luces de Times Square, Bryant Park si aún hay luz y rascacielos cerca del hotel.</p></div>
+                    <div class="mini"><b>Consejo de ritmo</b><p>No intentes añadir demasiadas cosas fuera de la zona. La clave es agrupar visitas cercanas y reservar energía para la tarde.</p></div>
+                  </div>
+                  <div class="links"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Newark%20Liberty%20International%20Airport%20to%20SpringHill%20Suites%20by%20Marriott%20New%20York%20Manhattan%20Times%20Square%20South" target="_blank">Ruta EWR → hotel</a>
+<a class="btn " href="https://www.njtransit.com/airport" target="_blank">NJ Transit Newark Airport</a>
+<a class="btn " href="https://www.google.com/maps/search/?api=1&query=SpringHill%20Suites%20by%20Marriott%20New%20York%20Manhattan%20Times%20Square%20South" target="_blank">Hotel Maps</a></div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="plan" open>
+            <summary>
+              <div class="plan-img">
+                <img src="https://images.unsplash.com/photo-1543716091-a840c05249ec?auto=format&fit=crop&w=1300&q=88" alt="Midtown + MoMA + Top of the Rock + Broadway">
+                <span class="tag">PLAN 1</span>
+              </div>
+              <div class="plan-title">
+                <h3>Midtown + MoMA + Top of the Rock + Broadway</h3>
+                <p>El Nueva York más icónico desde el hotel: Biblioteca Pública, Bryant Park, Grand Central, MoMA, Rockefeller Center, mirador y Times Square de noche.</p>
+              </div>
+              <div class="chev">⌄</div>
+            </summary>
+            <div class="body">
+              <div class="inside">
+                <div class="panel timeline">
+                  
+              <div class="step">
+                <div class="time">09:15</div>
+                <div>
+                  <b>Hotel → Bryant Park</b>
+                  <span>Salida caminando desde el hotel. Es una ruta fácil por Midtown para empezar sin metro.</span>
+                  <span class="route">🚶 1,2 km aprox. · 15-20 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">09:45</div>
+                <div>
+                  <b>Bryant Park + Biblioteca Pública</b>
+                  <span>Parque elegante y fachada preciosa. Muy buen primer spot para fotos clásicas de Manhattan.</span>
+                  <span class="route">📸 Escalinata biblioteca + Bryant Park</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">11:00</div>
+                <div>
+                  <b>Grand Central Terminal</b>
+                  <span>Vestíbulo espectacular con techo azul y ambiente de película. Subid a una escalera lateral para foto panorámica.</span>
+                  <span class="route">🚶 Bryant Park → Grand Central: 700 m · 8-10 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">12:15</div>
+                <div>
+                  <b>Comida en Midtown</b>
+                  <span>Xi’an Famous Foods si queréis noodles o Ess-a-Bagel si os apetece algo muy neoyorquino.</span>
+                  <span class="route">🍜 60 W 45th St / 🥯 831 3rd Ave</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">13:30</div>
+                <div>
+                  <b>MoMA</b>
+                  <span>Museo perfecto si hay nubes o lluvia. Arte moderno, obras icónicas y recorrido muy cómodo.</span>
+                  <span class="route">🚶 Grand Central → MoMA: 1 km · 12-15 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">16:00</div>
+                <div>
+                  <b>Rockefeller Center + St. Patrick’s</b>
+                  <span>Zona limpia, elegante y fácil. Catedral, tiendas, rascacielos y ambiente premium.</span>
+                  <span class="route">🚶 MoMA → Rockefeller: 500 m · 6-8 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">18:30</div>
+                <div>
+                  <b>Top of the Rock</b>
+                  <span>Mirador ideal para ver el Empire State de frente y Central Park al otro lado. Mejor con cielo despejado.</span>
+                  <span class="route">🎟️ Reservar cerca del atardecer si hay buena visibilidad</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">20:00</div>
+                <div>
+                  <b>Broadway + Times Square nocturno</b>
+                  <span>Después del musical, Times Square tiene todo el sentido: luces, pantallas y caos visual.</span>
+                  <span class="route">🚶 Zona Broadway → hotel: 10-18 min</span>
+                </div>
+              </div>
+                </div>
+                <div class="panel">
+                  <div class="mini-grid">
+                    <div class="mini"><b>Por qué merece la pena</b><p>Es eficiente y muy vistoso porque casi todo queda cerca del hotel. Ideal para una jornada con tarde-noche potente.</p></div>
+                    <div class="mini"><b>Mejores fotos</b><p>Biblioteca, Grand Central, MoMA, St. Patrick’s, Top of the Rock y Times Square nocturno.</p></div>
+                    <div class="mini"><b>Consejo de ritmo</b><p>No intentes añadir demasiadas cosas fuera de la zona. La clave es agrupar visitas cercanas y reservar energía para la tarde.</p></div>
+                  </div>
+                  <div class="links"><a class="btn gold" href="https://www.moma.org/visit/" target="_blank">MoMA</a>
+<a class="btn " href="https://www.rockefellercenter.com/tickets/top-of-the-rock-observation-deck/" target="_blank">Top of the Rock</a>
+<a class="btn " href="https://www.moulinrougebroadway.com/" target="_blank">Moulin Rouge</a></div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="plan" >
+            <summary>
+              <div class="plan-img">
+                <img src="https://images.unsplash.com/photo-1496588152823-86ff7695e68f?auto=format&fit=crop&w=1300&q=88" alt="Brooklyn Bridge + DUMBO + skyline">
+                <span class="tag">PLAN 2</span>
+              </div>
+              <div class="plan-title">
+                <h3>Brooklyn Bridge + DUMBO + skyline</h3>
+                <p>El plan más fotogénico: puente de Brooklyn, Washington Street, Pebble Beach, Jane’s Carousel y vistas de Manhattan.</p>
+              </div>
+              <div class="chev">⌄</div>
+            </summary>
+            <div class="body">
+              <div class="inside">
+                <div class="panel timeline">
+                  
+              <div class="step">
+                <div class="time">08:00</div>
+                <div>
+                  <b>Hotel → Brooklyn Bridge / City Hall</b>
+                  <span>Bajad en metro hacia City Hall para empezar temprano y evitar multitudes.</span>
+                  <span class="route">🚇 20-25 min + 8 min caminando</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">08:45</div>
+                <div>
+                  <b>Cruzar Brooklyn Bridge</b>
+                  <span>La estructura de cables, la madera del puente y el skyline son una de las mejores fotos del viaje.</span>
+                  <span class="route">🚶 1,8 km · 35-50 min con fotos</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">10:15</div>
+                <div>
+                  <b>DUMBO + Washington Street</b>
+                  <span>La foto viral del Manhattan Bridge entre edificios. Llegad pronto para evitar demasiada gente.</span>
+                  <span class="route">🚶 Salida puente → Washington St: 12-15 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">11:30</div>
+                <div>
+                  <b>Pebble Beach + Jane’s Carousel</b>
+                  <span>Zona preciosa junto al agua, con puente, skyline y ambiente muy especial.</span>
+                  <span class="route">📸 Pebble Beach con Manhattan al fondo</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">13:00</div>
+                <div>
+                  <b>Comida en DUMBO</b>
+                  <span>Juliana’s Pizza o Time Out Market si queréis varias opciones en el mismo sitio.</span>
+                  <span class="route">🍕 5-10 min caminando</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">16:00</div>
+                <div>
+                  <b>Williamsburg opcional</b>
+                  <span>Si seguís con energía: cafeterías, tiendas, murales y ambiente creativo.</span>
+                  <span class="route">🚇 DUMBO → Williamsburg: 25-35 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">19:30</div>
+                <div>
+                  <b>Atardecer skyline</b>
+                  <span>Si el cielo está limpio, quedaros hasta el atardecer en Brooklyn Bridge Park.</span>
+                  <span class="route">🌇 Manhattan iluminándose desde Brooklyn</span>
+                </div>
+              </div>
+                </div>
+                <div class="panel">
+                  <div class="mini-grid">
+                    <div class="mini"><b>Por qué merece la pena</b><p>Es la postal de Nueva York. Cruzar el puente y ver Manhattan desde Brooklyn es imprescindible.</p></div>
+                    <div class="mini"><b>Mejores fotos</b><p>Brooklyn Bridge temprano, Washington Street, Pebble Beach, Jane’s Carousel y skyline desde Old Pier 1.</p></div>
+                    <div class="mini"><b>Consejo de ritmo</b><p>No intentes añadir demasiadas cosas fuera de la zona. La clave es agrupar visitas cercanas y reservar energía para la tarde.</p></div>
+                  </div>
+                  <div class="links"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=SpringHill%20Suites%20Manhattan%20Times%20Square%20South%20to%20Brooklyn%20Bridge%20City%20Hall%20Station" target="_blank">Ruta desde hotel</a>
+<a class="btn " href="https://www.google.com/maps/search/?api=1&query=Washington%20Street%20Dumbo%20Brooklyn" target="_blank">Washington Street</a>
+<a class="btn " href="https://www.timeoutmarket.com/newyork/" target="_blank">Time Out Market</a></div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="plan" >
+            <summary>
+              <div class="plan-img">
+                <img src="https://images.unsplash.com/photo-1533106497176-45ae19e68ba2?auto=format&fit=crop&w=1300&q=88" alt="Central Park + Upper West Side + Columbia University">
+                <span class="tag">PLAN 3</span>
+              </div>
+              <div class="plan-title">
+                <h3>Central Park + Upper West Side + Columbia University</h3>
+                <p>Parque, brownstones, campus universitario y museo si el clima falla. Un día bonito, elegante y algo más local.</p>
+              </div>
+              <div class="chev">⌄</div>
+            </summary>
+            <div class="body">
+              <div class="inside">
+                <div class="panel timeline">
+                  
+              <div class="step">
+                <div class="time">09:00</div>
+                <div>
+                  <b>Hotel → Columbus Circle</b>
+                  <span>Subid hasta la entrada suroeste de Central Park. Metro o taxi corto; caminando se alarga.</span>
+                  <span class="route">🚇 15-20 min · 🚶 35-40 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">09:30</div>
+                <div>
+                  <b>Central Park: Gapstow, The Mall, Bethesda</b>
+                  <span>Ruta por puntos muy bonitos del parque. Bethesda Terrace y Bow Bridge son clave.</span>
+                  <span class="route">🚶 3-4 km con calma</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">12:00</div>
+                <div>
+                  <b>MET o Historia Natural si llueve</b>
+                  <span>El MET es más elegante; Historia Natural es más fácil y entretenido. Ambos son planazo con lluvia.</span>
+                  <span class="route">🚶 Bethesda → MET: 15 min · Historia Natural: 20 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">14:00</div>
+                <div>
+                  <b>Comida Upper West</b>
+                  <span>Algo sencillo: bagel, pizza, hamburguesa o comida rápida local antes de subir a Columbia.</span>
+                  <span class="route">🥯 Comida informal</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">15:30</div>
+                <div>
+                  <b>Columbia University</b>
+                  <span>Campus precioso: Low Memorial Library, escalinatas y jardines centrales. Estética de película universitaria.</span>
+                  <span class="route">🚇 116 St-Columbia · luego 3 min andando</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">17:00</div>
+                <div>
+                  <b>Catedral St. John the Divine / Riverside</b>
+                  <span>La catedral es enorme y poco obvia; Riverside Park es tranquilo si queréis bajar ritmo.</span>
+                  <span class="route">🚶 Columbia → Catedral: 10-12 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">18:30</div>
+                <div>
+                  <b>Vuelta a Midtown</b>
+                  <span>Metro hacia Times Square/Penn Station. Día de paseo largo pero muy agradable.</span>
+                  <span class="route">🚇 Columbia → hotel: 25-35 min</span>
+                </div>
+              </div>
+                </div>
+                <div class="panel">
+                  <div class="mini-grid">
+                    <div class="mini"><b>Por qué merece la pena</b><p>Añade una Nueva York menos típica: campus universitario, Upper West Side y Central Park con ritmo más tranquilo.</p></div>
+                    <div class="mini"><b>Mejores fotos</b><p>Bethesda Terrace, Bow Bridge, The Mall, Low Library y escalinatas de Columbia.</p></div>
+                    <div class="mini"><b>Consejo de ritmo</b><p>No intentes añadir demasiadas cosas fuera de la zona. La clave es agrupar visitas cercanas y reservar energía para la tarde.</p></div>
+                  </div>
+                  <div class="links"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Columbia%20University%20Low%20Memorial%20Library%20New%20York" target="_blank">Columbia Maps</a>
+<a class="btn " href="https://www.metmuseum.org/visit/plan-your-visit" target="_blank">MET</a>
+<a class="btn " href="https://www.amnh.org/plan-your-visit" target="_blank">Historia Natural</a></div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="plan" >
+            <summary>
+              <div class="plan-img">
+                <img src="https://images.unsplash.com/photo-1500916434205-0c77489c6cf7?auto=format&fit=crop&w=1300&q=88" alt="SoHo + Nolita + Chinatown + Little Italy">
+                <span class="tag">PLAN 4</span>
+              </div>
+              <div class="plan-title">
+                <h3>SoHo + Nolita + Chinatown + Little Italy</h3>
+                <p>Calles bonitas, tiendas, cafés, dumplings, fachadas de hierro y mucho ambiente. Perfecto con nubes o lluvia suave.</p>
+              </div>
+              <div class="chev">⌄</div>
+            </summary>
+            <div class="body">
+              <div class="inside">
+                <div class="panel timeline">
+                  
+              <div class="step">
+                <div class="time">10:00</div>
+                <div>
+                  <b>Hotel → SoHo</b>
+                  <span>Metro hacia Canal St / Prince St. Empezad por SoHo y bajad hacia Chinatown para comer.</span>
+                  <span class="route">🚇 20-25 min aprox.</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">10:30</div>
+                <div>
+                  <b>SoHo: Greene, Prince, Broadway</b>
+                  <span>Fachadas cast-iron, tiendas bonitas y calles con mucho carácter.</span>
+                  <span class="route">🚶 1,5-2 km con paradas</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">12:00</div>
+                <div>
+                  <b>Nolita + Elizabeth Street</b>
+                  <span>Zona pequeña y cuidada, perfecta para cafés, escaparates y fotos menos obvias.</span>
+                  <span class="route">🚶 SoHo → Nolita: 8-12 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">13:30</div>
+                <div>
+                  <b>Chinatown para comer</b>
+                  <span>Dumplings, noodles, panecillos y platos rápidos con mucha personalidad.</span>
+                  <span class="route">🥟 Nolita → Chinatown: 10 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">15:30</div>
+                <div>
+                  <b>Doyers Street + Little Italy</b>
+                  <span>Doyers es curva y muy fotogénica; Mulberry Street merece una pasada corta.</span>
+                  <span class="route">🚶 Todo compacto: 1 km aprox.</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">17:30</div>
+                <div>
+                  <b>Washington Square Park / West Village opcional</b>
+                  <span>Si hay energía, subid para cerrar con ambiente universitario y calles preciosas.</span>
+                  <span class="route">🚶 25-30 min · 🚇 vuelta hotel: 20 min</span>
+                </div>
+              </div>
+                </div>
+                <div class="panel">
+                  <div class="mini-grid">
+                    <div class="mini"><b>Por qué merece la pena</b><p>Es el día más de callejeo con estilo: visual, auténtico, barato para comer y flexible.</p></div>
+                    <div class="mini"><b>Mejores fotos</b><p>Greene Street, Prince Street, Elizabeth Street, Doyers Street, Chinatown y Mulberry Street.</p></div>
+                    <div class="mini"><b>Consejo de ritmo</b><p>No intentes añadir demasiadas cosas fuera de la zona. La clave es agrupar visitas cercanas y reservar energía para la tarde.</p></div>
+                  </div>
+                  <div class="links"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=SpringHill%20Suites%20Manhattan%20Times%20Square%20South%20to%20Greene%20Street%20SoHo%20New%20York" target="_blank">Ruta a SoHo</a>
+<a class="btn " href="https://www.google.com/maps/search/?api=1&query=Doyers%20Street%20Chinatown%20New%20York" target="_blank">Doyers Street</a></div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="plan" >
+            <summary>
+              <div class="plan-img">
+                <img src="https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2?auto=format&fit=crop&w=1300&q=88" alt="Chelsea Market + High Line + Little Island + West Village">
+                <span class="tag">PLAN 5</span>
+              </div>
+              <div class="plan-title">
+                <h3>Chelsea Market + High Line + Little Island + West Village</h3>
+                <p>Ruta moderna y cómoda: mercado gastronómico, paseo elevado, Meatpacking District y brownstones preciosos.</p>
+              </div>
+              <div class="chev">⌄</div>
+            </summary>
+            <div class="body">
+              <div class="inside">
+                <div class="panel timeline">
+                  
+              <div class="step">
+                <div class="time">10:00</div>
+                <div>
+                  <b>Hotel → Hudson Yards</b>
+                  <span>Se puede ir caminando desde el hotel. Si queréis ahorrar pasos, metro o bus corto.</span>
+                  <span class="route">🚶 20-25 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">10:45</div>
+                <div>
+                  <b>High Line</b>
+                  <span>Paseo elevado entre arquitectura, vegetación y vistas urbanas.</span>
+                  <span class="route">🚶 2,3 km · 45-70 min con fotos</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">12:30</div>
+                <div>
+                  <b>Chelsea Market</b>
+                  <span>Perfecto para comer y refugiarse si llueve. Estética industrial y muchas opciones informales.</span>
+                  <span class="route">🌮 Los Tacos No.1 / Very Fresh Noodles</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">14:30</div>
+                <div>
+                  <b>Meatpacking + Little Island</b>
+                  <span>Zona trendy y cómoda. Little Island tiene diseño curioso y vistas al Hudson.</span>
+                  <span class="route">🚶 Chelsea Market → Little Island: 10-12 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">16:30</div>
+                <div>
+                  <b>West Village</b>
+                  <span>Calles arboladas, brownstones, escaleras exteriores, cafés y mucho encanto.</span>
+                  <span class="route">🚶 Little Island → West Village: 15-20 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">18:30</div>
+                <div>
+                  <b>Cena informal y vuelta</b>
+                  <span>Joe’s Pizza Carmine o Mamoun’s Falafel. Luego metro o taxi corto al hotel.</span>
+                  <span class="route">🚇 West Village → hotel: 20-25 min</span>
+                </div>
+              </div>
+                </div>
+                <div class="panel">
+                  <div class="mini-grid">
+                    <div class="mini"><b>Por qué merece la pena</b><p>Combina interior, exterior, comida, diseño urbano y barrios preciosos en una ruta lógica.</p></div>
+                    <div class="mini"><b>Mejores fotos</b><p>High Line, Chelsea Market, Little Island, Perry Street y fachadas del West Village.</p></div>
+                    <div class="mini"><b>Consejo de ritmo</b><p>No intentes añadir demasiadas cosas fuera de la zona. La clave es agrupar visitas cercanas y reservar energía para la tarde.</p></div>
+                  </div>
+                  <div class="links"><a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=SpringHill%20Suites%20Manhattan%20Times%20Square%20South%20to%20Hudson%20Yards%20Vessel" target="_blank">Ruta a Hudson Yards</a>
+<a class="btn " href="https://www.chelseamarket.com/" target="_blank">Chelsea Market</a>
+<a class="btn " href="https://littleisland.org/" target="_blank">Little Island</a></div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="plan" >
+            <summary>
+              <div class="plan-img">
+                <img src="https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=1300&q=88" alt="Staten Island Ferry gratis + Estatua desde el agua + Downtown">
+                <span class="tag">PLAN 6</span>
+              </div>
+              <div class="plan-title">
+                <h3>Staten Island Ferry gratis + Estatua desde el agua + Downtown</h3>
+                <p>Plan perfecto para ver la Estatua de la Libertad desde el ferry gratuito, disfrutar el skyline desde el agua y recorrer Downtown sin perder medio día visitando Liberty Island.</p>
+              </div>
+              <div class="chev">⌄</div>
+            </summary>
+            <div class="body">
+              <div class="inside">
+                <div class="panel timeline">
+                  
+              <div class="step">
+                <div class="time">08:30</div>
+                <div>
+                  <b>Hotel → Whitehall Terminal</b>
+                  <span>Metro hacia South Ferry / Whitehall St. El objetivo es llegar a la terminal del Staten Island Ferry, que es gratuito y no requiere entrada.</span>
+                  <span class="route">🚇 25-35 min aprox. desde Midtown</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">09:15</div>
+                <div>
+                  <b>Staten Island Ferry gratuito</b>
+                  <span>No se visita la isla ni se baja en la Estatua. La gracia es verla desde el ferry gratis, con vistas muy buenas del skyline de Manhattan.</span>
+                  <span class="route">⛴️ Trayecto ida: 25 min aprox. · al llegar, vuelta en el siguiente ferry</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">10:30</div>
+                <div>
+                  <b>Vuelta a Manhattan + Battery Park</b>
+                  <span>Tras volver en ferry a Manhattan, paseo corto por Battery Park y bajada hacia Charging Bull.</span>
+                  <span class="route">🚶 Whitehall Terminal → Battery Park: 5-8 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">11:15</div>
+                <div>
+                  <b>Charging Bull + Wall Street + Trinity Church</b>
+                  <span>Zona financiera clásica: calles estrechas, edificios altos, Trinity Church y ambiente Wall Street.</span>
+                  <span class="route">🚶 Battery Park → Charging Bull: 6-8 min · Charging Bull → Wall St: 5-8 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">13:00</div>
+                <div>
+                  <b>Comida rápida Downtown</b>
+                  <span>Los Tacos No.1 Tribeca, Pisillo Italian Panini o algo sencillo antes de Oculus.</span>
+                  <span class="route">🌮 Downtown → Oculus: 10-15 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">14:30</div>
+                <div>
+                  <b>Oculus + Memorial 9/11</b>
+                  <span>Oculus es espectacular visualmente; el Memorial es sobrio e impactante.</span>
+                  <span class="route">🚶 Wall St → Oculus: 12-15 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">16:30</div>
+                <div>
+                  <b>Vuelta o One World opcional</b>
+                  <span>Si el día está despejado y os apetece otro mirador, One World es opción; si no, vuelta tranquila.</span>
+                  <span class="route">🚇 Downtown → hotel: 25-30 min</span>
+                </div>
+              </div>
+                </div>
+                <div class="panel">
+                  <div class="mini-grid">
+                    <div class="mini"><b>Por qué merece la pena</b><p>Es la forma más eficiente de ver la Estatua sin visitar la isla: ferry gratuito, skyline desde el agua y Downtown en la misma mañana.</p></div>
+                    <div class="mini"><b>Mejores fotos</b><p>Estatua desde el ferry, skyline de Manhattan desde el agua, Battery Park, Wall Street, Oculus y Memorial 9/11.</p></div>
+                    <div class="mini"><b>Consejo de ritmo</b><p>No intentes añadir demasiadas cosas fuera de la zona. La clave es agrupar visitas cercanas y reservar energía para la tarde.</p></div>
+                  </div>
+                  <div class="links"><a class="btn gold" href="https://www.siferry.com/" target="_blank">Staten Island Ferry</a>
+<a class="btn " href="https://www.911memorial.org/visit/museum-1" target="_blank">Museo 9/11</a>
+<a class="btn " href="https://www.google.com/maps/search/?api=1&query=SpringHill%20Suites%20Manhattan%20Times%20Square%20South%20to%20Whitehall%20Terminal%20Staten%20Island%20Ferry" target="_blank">Ruta a Whitehall</a></div>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="plan" >
+            <summary>
+              <div class="plan-img">
+                <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=1300&q=88" alt="Empire State + Flatiron + Hudson Yards + SUMMIT / Edge">
+                <span class="tag">PLAN 7</span>
+              </div>
+              <div class="plan-title">
+                <h3>Empire State + Flatiron + Hudson Yards + SUMMIT / Edge</h3>
+                <p>Día de arquitectura y miradores. Solo lo exprimiría si hay buena visibilidad.</p>
+              </div>
+              <div class="chev">⌄</div>
+            </summary>
+            <div class="body">
+              <div class="inside">
+                <div class="panel timeline">
+                  
+              <div class="step">
+                <div class="time">09:30</div>
+                <div>
+                  <b>Hotel → Empire State Building</b>
+                  <span>Está cerca. Se puede ir caminando y pasar por Koreatown si queréis café.</span>
+                  <span class="route">🚶 900 m · 12-15 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">10:00</div>
+                <div>
+                  <b>Empire State</b>
+                  <span>Icono absoluto. Si ya subís a Top of the Rock, podéis verlo desde fuera; si queréis el clásico, subid temprano.</span>
+                  <span class="route">🎟️ Mejor temprano para evitar colas</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">12:00</div>
+                <div>
+                  <b>Flatiron + Madison Square Park</b>
+                  <span>Arquitectura bonita y zona agradable. Foto reconocible del Flatiron desde la isleta.</span>
+                  <span class="route">🚶 Empire → Flatiron: 1,2 km · 15 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">13:30</div>
+                <div>
+                  <b>Comida Madison Square Park</b>
+                  <span>Shake Shack en el parque o Eataly si queréis italiano informal.</span>
+                  <span class="route">🍔 Shake Shack ubicación bonita</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">15:30</div>
+                <div>
+                  <b>Hudson Yards + Vessel exterior</b>
+                  <span>Zona moderna y brillante. Encaja genial con Edge o bajando por High Line.</span>
+                  <span class="route">🚇 Flatiron → Hudson Yards: 20-25 min</span>
+                </div>
+              </div>
+
+              <div class="step">
+                <div class="time">17:30</div>
+                <div>
+                  <b>SUMMIT o Edge</b>
+                  <span>SUMMIT es más viral y de reflejos; Edge es terraza abierta y vértigo.</span>
+                  <span class="route">🌇 Mejor al atardecer con cielo despejado</span>
+                </div>
+              </div>
+                </div>
+                <div class="panel">
+                  <div class="mini-grid">
+                    <div class="mini"><b>Por qué merece la pena</b><p>Concentra rascacielos, arquitectura y mirador moderno. Día muy wow si la visibilidad acompaña.</p></div>
+                    <div class="mini"><b>Mejores fotos</b><p>Empire desde calle 33, Flatiron, Madison Square Park, Vessel, SUMMIT o Edge.</p></div>
+                    <div class="mini"><b>Consejo de ritmo</b><p>No intentes añadir demasiadas cosas fuera de la zona. La clave es agrupar visitas cercanas y reservar energía para la tarde.</p></div>
+                  </div>
+                  <div class="links"><a class="btn gold" href="https://www.esbnyc.com/buy-tickets" target="_blank">Empire State</a>
+<a class="btn " href="https://summitov.com/tickets/" target="_blank">SUMMIT</a>
+<a class="btn " href="https://www.edgenyc.com/en/buy-tickets" target="_blank">Edge</a></div>
+                </div>
+              </div>
+            </div>
+          </details></div>
+      </div>
+    </section>
+
+    <section id="excursiones">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Excursiones prioritarias.</h2>
+          <p>Dos experiencias que conviene reservar como bloques principales de jornada, sin cargar demasiado el resto del día.</p>
+        </div>
+        <div class="grid-4">
+          <article class="info-card"><h3>Washington DC</h3><p>Excursión de día completo solo a Washington. Ideal para cambiar de ciudad y ver Casa Blanca, Capitolio, National Mall y memoriales.</p><div class="links"><a class="btn gold" href="https://www.civitatis.com/es/nueva-york/excursion-washington/?_gl=1*1vl0s3u*_up*MQ..*_gs*MQ..&gclid=CjwKCAjw8uTQBhAdEiwAVvtJykk-f0EnSqA6Uzq22BAs1X5G3wFXEzKXYrVYw-KVBL6kZ0QnS_JyxhoCkNIQAvD_BwE&gclsrc=aw.ds&gbraid=0AAAAADSEWH2S27mXJpd2q4oOVk4zusl5w" target="_blank">Civitatis Washington</a></div></article>
+          <article class="info-card"><h3>Contrastes de Nueva York</h3><p>Bronx, Queens, Brooklyn y zonas que por libre requieren bastante logística. Muy útil para una primera visita.</p><div class="links"><a class="btn gold" href="https://www.civitatis.com/es/nueva-york/contrastes-nueva-york/?_gl=1*1vl0s3u*_up*MQ..*_gs*MQ..&gclid=CjwKCAjw8uTQBhAdEiwAVvtJykk-f0EnSqA6Uzq22BAs1X5G3wFXEzKXYrVYw-KVBL6kZ0QnS_JyxhoCkNIQAvD_BwE&gclsrc=aw.ds&gbraid=0AAAAADSEWH2S27mXJpd2q4oOVk4zusl5w" target="_blank">Civitatis Contrastes</a></div></article>
+          <article class="info-card"><h3>Cuándo hacerlas</h3><p>Washington puede encajar en un día gris. Contrastes puede encajar cualquier día, pero no lo juntaría con un mirador caro.</p></article>
+          <article class="info-card"><h3>Después</h3><p>Tras cualquiera de las dos excursiones, cena fácil cerca del hotel y descanso. Son días largos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tickets">
+      <div class="wrap">
+        <div class="section-head"><h2>Tickets y enlaces útiles.</h2><p>Acceso directo a las principales atracciones, miradores, museos y excursiones recomendadas durante el viaje.</p></div>
+        <div class="ticket-grid"><article class="ticket"><h3>Top of the Rock</h3><p>Mirador prioritario para ver el Empire State de frente. Mejor al atardecer con cielo despejado.</p><div class="links"><a class="btn gold" href="https://www.rockefellercenter.com/tickets/top-of-the-rock-observation-deck/" target="_blank">Abrir enlace</a></div></article>
+<article class="ticket"><h3>Empire State</h3><p>El clásico de Nueva York. Subir o verlo desde fuera según presupuesto y miradores elegidos.</p><div class="links"><a class="btn gold" href="https://www.esbnyc.com/buy-tickets" target="_blank">Abrir enlace</a></div></article>
+<article class="ticket"><h3>SUMMIT One Vanderbilt</h3><p>Experiencia más viral: reflejos, cristales y estética muy de contenido.</p><div class="links"><a class="btn gold" href="https://summitov.com/tickets/" target="_blank">Abrir enlace</a></div></article>
+<article class="ticket"><h3>Edge</h3><p>Terraza al aire libre con suelo de cristal. Muy wow si no hay niebla.</p><div class="links"><a class="btn gold" href="https://www.edgenyc.com/en/buy-tickets" target="_blank">Abrir enlace</a></div></article>
+<article class="ticket"><h3>Staten Island Ferry</h3><p>Ferry gratuito para ver la Estatua desde el agua sin visitar Liberty Island.</p><div class="links"><a class="btn gold" href="https://www.siferry.com/" target="_blank">Abrir enlace</a></div></article>
+<article class="ticket"><h3>MoMA</h3><p>Museo imprescindible para día nublado o lluvioso en Midtown.</p><div class="links"><a class="btn gold" href="https://www.moma.org/visit/" target="_blank">Abrir enlace</a></div></article>
+<article class="ticket"><h3>Washington DC</h3><p>Excursión solo a Washington. Día largo, sin meter planes ambiciosos después.</p><div class="links"><a class="btn gold" href="https://www.civitatis.com/es/nueva-york/excursion-washington/?_gl=1*1vl0s3u*_up*MQ..*_gs*MQ..&gclid=CjwKCAjw8uTQBhAdEiwAVvtJykk-f0EnSqA6Uzq22BAs1X5G3wFXEzKXYrVYw-KVBL6kZ0QnS_JyxhoCkNIQAvD_BwE&gclsrc=aw.ds&gbraid=0AAAAADSEWH2S27mXJpd2q4oOVk4zusl5w" target="_blank">Abrir enlace</a></div></article>
+<article class="ticket"><h3>Contrastes de Nueva York</h3><p>Bronx, Queens, Brooklyn y otra cara de la ciudad sin complicaros con logística.</p><div class="links"><a class="btn gold" href="https://www.civitatis.com/es/nueva-york/contrastes-nueva-york/?_gl=1*1vl0s3u*_up*MQ..*_gs*MQ..&gclid=CjwKCAjw8uTQBhAdEiwAVvtJykk-f0EnSqA6Uzq22BAs1X5G3wFXEzKXYrVYw-KVBL6kZ0QnS_JyxhoCkNIQAvD_BwE&gclsrc=aw.ds&gbraid=0AAAAADSEWH2S27mXJpd2q4oOVk4zusl5w" target="_blank">Abrir enlace</a></div></article>
+<article class="ticket"><h3>Moulin Rouge Broadway</h3><p>Plan nocturno ideal. Después encaja Times Square de noche.</p><div class="links"><a class="btn gold" href="https://www.moulinrougebroadway.com/" target="_blank">Abrir enlace</a></div></article></div>
+      </div>
+    </section>
+
+    <section id="restaurantes">
+      <div class="wrap">
+        <div class="section-head"><h2>Restaurantes baratos y bien ubicados.</h2><p>Cada sitio incluye tipo de comida, zona, dirección y acceso directo a Google Maps para poder abrirlo durante el viaje.</p></div>
+        <div class="food-grid">
+        <article class="food-card">
+          <div class="food-head"><span>$</span><small>Times Square / Midtown</small></div>
+          <h3>Los Tacos No. 1 · Times Square</h3>
+          <p class="food-type">🍽️ Mexicana / tacos</p>
+          <p class="addr">📍 229 W 43rd St, New York, NY 10036</p>
+          <p><b>Qué pedir:</b> Tacos de adobada, carne asada o pollo.</p>
+          <p>Muy útil cerca de Broadway y del hotel; rápido, barato y con mucha fama.</p>
+          <div class="links">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Los%20Tacos%20No.%201%20229%20W%2043rd%20St%20New%20York" target="_blank">Google Maps</a>
+            <a class="btn" href="https://www.lostacos1.com/locations/" target="_blank">Web</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-head"><span>$</span><small>Times Square</small></div>
+          <h3>Joe’s Pizza · Times Square</h3>
+          <p class="food-type">🍽️ Pizza slice neoyorquina</p>
+          <p class="addr">📍 1435 Broadway, New York, NY 10018</p>
+          <p><b>Qué pedir:</b> Classic cheese slice.</p>
+          <p>Ideal después de Broadway o Times Square para cenar rápido sin complicarse.</p>
+          <div class="links">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Joe%27s%20Pizza%201435%20Broadway%20New%20York" target="_blank">Google Maps</a>
+            <a class="btn" href="https://www.joespizzanyc.com/" target="_blank">Web</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-head"><span>$</span><small>Midtown</small></div>
+          <h3>Xi’an Famous Foods · Midtown</h3>
+          <p class="food-type">🍽️ China / noodles</p>
+          <p class="addr">📍 60 W 45th St, New York, NY 10036</p>
+          <p><b>Qué pedir:</b> Spicy cumin lamb noodles o hand-ripped noodles.</p>
+          <p>Comida sabrosa y diferente en pleno Midtown; buena alternativa a hamburguesa/pizza.</p>
+          <div class="links">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Xi%27an%20Famous%20Foods%2060%20W%2045th%20St%20New%20York" target="_blank">Google Maps</a>
+            <a class="btn" href="https://www.xianfoods.com/" target="_blank">Web</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-head"><span>$</span><small>Midtown East</small></div>
+          <h3>Ess-a-Bagel · Midtown East</h3>
+          <p class="food-type">🍽️ Bagels / desayuno</p>
+          <p class="addr">📍 831 3rd Ave, New York, NY 10022</p>
+          <p><b>Qué pedir:</b> Bagel con cream cheese, lox o pastrami.</p>
+          <p>Muy buena opción para desayuno/comida rápida con sabor neoyorquino.</p>
+          <div class="links">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Ess-a-Bagel%20831%203rd%20Ave%20New%20York" target="_blank">Google Maps</a>
+            <a class="btn" href="https://www.ess-a-bagel.com/hours-and-locations/" target="_blank">Web</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-head"><span>$</span><small>Chelsea Market</small></div>
+          <h3>Los Tacos No. 1 · Chelsea Market</h3>
+          <p class="food-type">🍽️ Mexicana / tacos</p>
+          <p class="addr">📍 75 9th Ave, New York, NY 10011</p>
+          <p><b>Qué pedir:</b> Tacos de adobada + agua fresca.</p>
+          <p>La mejor opción barata dentro de Chelsea Market antes o después de High Line.</p>
+          <div class="links">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Los%20Tacos%20No.%201%20Chelsea%20Market%2075%209th%20Ave%20New%20York" target="_blank">Google Maps</a>
+            <a class="btn" href="https://www.lostacos1.com/locations/" target="_blank">Web</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-head"><span>$-$$</span><small>Chelsea Market</small></div>
+          <h3>Very Fresh Noodles</h3>
+          <p class="food-type">🍽️ Noodles / asiática</p>
+          <p class="addr">📍 Chelsea Market, 75 9th Ave, New York, NY 10011</p>
+          <p><b>Qué pedir:</b> Tingly cumin lamb noodles.</p>
+          <p>Opción potente y sabrosa si queréis algo más original dentro de Chelsea Market.</p>
+          <div class="links">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Very%20Fresh%20Noodles%20Chelsea%20Market%20New%20York" target="_blank">Google Maps</a>
+            <a class="btn" href="https://www.veryfreshnoodles.com/" target="_blank">Web</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-head"><span>$</span><small>West Village</small></div>
+          <h3>Joe’s Pizza · Carmine St</h3>
+          <p class="food-type">🍽️ Pizza slice neoyorquina</p>
+          <p class="addr">📍 7 Carmine St, New York, NY 10014</p>
+          <p><b>Qué pedir:</b> Classic cheese slice.</p>
+          <p>Perfecta para cerrar un paseo por West Village, SoHo o Washington Square Park.</p>
+          <div class="links">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Joe%27s%20Pizza%207%20Carmine%20St%20New%20York" target="_blank">Google Maps</a>
+            <a class="btn" href="https://www.joespizzanyc.com/" target="_blank">Web</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-head"><span>$</span><small>Greenwich Village</small></div>
+          <h3>Mamoun’s Falafel</h3>
+          <p class="food-type">🍽️ Falafel / Oriente Medio</p>
+          <p class="addr">📍 119 MacDougal St, New York, NY 10012</p>
+          <p><b>Qué pedir:</b> Falafel sandwich o shawarma.</p>
+          <p>Barato, rápido y muy práctico cerca de Washington Square Park.</p>
+          <div class="links">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Mamoun%27s%20Falafel%20119%20MacDougal%20St%20New%20York" target="_blank">Google Maps</a>
+            <a class="btn" href="https://mamouns.com/" target="_blank">Web</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-head"><span>$-$$</span><small>Flatiron</small></div>
+          <h3>Shake Shack · Madison Square Park</h3>
+          <p class="food-type">🍽️ Hamburguesas</p>
+          <p class="addr">📍 Madison Ave & E 23rd St, New York, NY 10010</p>
+          <p><b>Qué pedir:</b> ShackBurger + fries.</p>
+          <p>Aunque sea cadena, esta ubicación es bonita y encaja muy bien con Flatiron.</p>
+          <div class="links">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Shake%20Shack%20Madison%20Square%20Park%20New%20York" target="_blank">Google Maps</a>
+            <a class="btn" href="https://shakeshack.com/" target="_blank">Web</a>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="food-head"><span>$$</span><small>DUMBO</small></div>
+          <h3>Juliana’s Pizza</h3>
+          <p class="food-type">🍽️ Pizza napolitana / Brooklyn</p>
+          <p class="addr">📍 19 Old Fulton St, Brooklyn, NY 11201</p>
+          <p><b>Qué pedir:</b> Pizza margherita o pepperoni.</p>
+          <p>Muy buena para comer en DUMBO tras Brooklyn Bridge.</p>
+          <div class="links">
+            <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Juliana%27s%20Pizza%2019%20Old%20Fulton%20St%20Brooklyn" target="_blank">Google Maps</a>
+            <a class="btn" href="https://julianaspizza.com/" target="_blank">Web</a>
+          </div>
+        </article></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="highlight">
+          <div>
+            <span class="pill">🧠 Consejo final</span>
+            <h2 style="margin-top:16px">No compres todos los miradores antes de ver el cielo.</h2>
+            <p>Reserva con antelación lo que tenga día fijo —Washington, Contrastes o Broadway— y deja Top of the Rock, SUMMIT, Edge o Empire State para el día con mejor visibilidad.</p>
+          </div>
+          <a class="btn gold" href="#itinerarios">Ver itinerarios</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating" href="#top" aria-label="Volver arriba">↑</a>
+  <footer>
+    <div class="wrap">
+      <b>Nueva York 2026</b>
+      <p style="max-width:780px;margin:12px auto 0;line-height:1.5">Guía de viaje para combinar vuelos, llegada, hotel, imprescindibles de Nueva York, barrios con personalidad, museos, miradores, excursiones y restaurantes prácticos.</p>
+    </div>
+  </footer>
+</body>
+</html>
